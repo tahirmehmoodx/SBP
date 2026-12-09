@@ -1,0 +1,22 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "statement_timeout": 0,
+                "query_timeout": 0,
+                "connectionTimeoutMillis": 0,
+                "idleTimeoutMillis": 10000,
+                "max": 10
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "Portfolio DB",
+            "database": "portfolio",
+            "username": "postgres"
+        }
+    ]
+}
